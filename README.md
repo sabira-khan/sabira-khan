@@ -37,12 +37,9 @@ Open to remote roles.
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [eloquent-mcp](https://github.com/sabira-khan/eloquent-mcp) | Read-only Eloquent query tools for Laravel AI SDK agents, Claude Code and other MCP clients. The agent only sees the models and columns you choose, scoped to a tenant | PHP, Laravel, laravel/mcp, laravel/ai |
-| [orm-mcp-bench](https://github.com/sabira-khan/orm-mcp-bench) | Benchmark of raw SQL, raw SQL with written rules, and eloquent-mcp on 30 questions over a Laravel shop. eloquent-mcp reached 82% (91% on questions it can express) and was the only setup where no secret reached the model | Python, Claude, Laravel |
-| [text2sql-bench](https://github.com/sabira-khan/text2sql-bench) | Text-to-SQL on BIRD Mini-Dev. A DSPy agent with a read-only database tool lifts Claude Haiku from 60.6% to 73.8%, with a LangGraph pipeline compared against it | Python, DSPy, LangGraph |
+| [eloquent-mcp](https://github.com/sabira-khan/eloquent-mcp) | Read-only Eloquent query tools for Laravel AI SDK agents and MCP clients, scoped to the models and tenant you choose. In my [benchmark](https://github.com/sabira-khan/orm-mcp-bench) it was the only setup where no secret reached the model | PHP, Laravel, laravel/mcp, laravel/ai |
+| [text2sql-bench](https://github.com/sabira-khan/text2sql-bench) | Text-to-SQL on BIRD Mini-Dev. A DSPy agent with a read-only database tool lifts Claude Haiku from 60.6% to 73.8% | Python, DSPy, LangGraph |
 | [listing-agent](https://github.com/sabira-khan/listing-agent) | WhatsApp assistant for real estate offices: turns owner offers into listings and ads, and qualifies buyers, with evals | Claude, WhatsApp Cloud API |
-| [whatsapp-shop-agent](https://github.com/sabira-khan/whatsapp-shop-agent) | A shopping agent on WhatsApp that searches a Shopify store, builds the cart and sends a checkout link | Claude tool calling, Shopify, Twilio |
-| [CatalogBridge](https://github.com/sabira-khan/catalogbridge) | Migrates seller catalogs between marketplaces with human review. Nebius x NVIDIA AI Hackathon | Python, NVIDIA Nemotron |
 | [Taste Gifts](https://github.com/sabira-khan/taste-gift-finder) | Turns someone's taste into gift picks from a live Shopify store. Qloo Agentic Hackathon, [live demo](https://taste-gifts.netlify.app) | Nuxt, Claude, Qloo |
 
 My [portfolio](https://sabirakhan.com) also has an assistant built on the Claude API: ask it about my work and it answers from my profile and live GitHub activity.
