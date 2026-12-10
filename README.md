@@ -37,7 +37,10 @@ Open to remote roles.
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [eloquent-mcp](https://github.com/sabira-khan/eloquent-mcp) | Lets AI agents like Claude Code read app data only through the Eloquent models you choose, as a read-only MCP server | PHP, Laravel, laravel/mcp |
+| [eloquent-mcp](https://github.com/sabira-khan/eloquent-mcp) | Read-only Eloquent query tools for Laravel AI SDK agents, Claude Code and other MCP clients. The agent only sees the models and columns you choose, scoped to a tenant | PHP, Laravel, laravel/mcp, laravel/ai |
+| [orm-mcp-bench](https://github.com/sabira-khan/orm-mcp-bench) | Benchmark of raw SQL, raw SQL with written rules, and eloquent-mcp on 30 questions over a Laravel shop. eloquent-mcp reached 82% (91% on questions it can express) and was the only setup where no secret reached the model | Python, Claude, Laravel |
+| [text2sql-bench](https://github.com/sabira-khan/text2sql-bench) | Text-to-SQL on BIRD Mini-Dev. A DSPy agent with a read-only database tool lifts Claude Haiku from 60.6% to 73.8%, with a LangGraph pipeline compared against it | Python, DSPy, LangGraph |
+| [listing-agent](https://github.com/sabira-khan/listing-agent) | WhatsApp assistant for real estate offices: turns owner offers into listings and ads, and qualifies buyers, with evals | Claude, WhatsApp Cloud API |
 | [whatsapp-shop-agent](https://github.com/sabira-khan/whatsapp-shop-agent) | A shopping agent on WhatsApp that searches a Shopify store, builds the cart and sends a checkout link | Claude tool calling, Shopify, Twilio |
 | [CatalogBridge](https://github.com/sabira-khan/catalogbridge) | Migrates seller catalogs between marketplaces with human review. Nebius x NVIDIA AI Hackathon | Python, NVIDIA Nemotron |
 | [Taste Gifts](https://github.com/sabira-khan/taste-gift-finder) | Turns someone's taste into gift picks from a live Shopify store. Qloo Agentic Hackathon, [live demo](https://taste-gifts.netlify.app) | Nuxt, Claude, Qloo |
@@ -46,11 +49,22 @@ My [portfolio](https://sabirakhan.com) also has an assistant built on the Claude
 
 ## Open source
 
+**Packages**
+
+- [drizzle-tree](https://github.com/sabira-khan/drizzle-tree) ([npm](https://www.npmjs.com/package/drizzle-tree)): recursive tree queries for Drizzle ORM on Postgres, SQLite and MySQL: descendants, ancestors, roots, leaves, siblings and a check that stops a node moving under its own child
+- [eloquent-mcp](https://github.com/sabira-khan/eloquent-mcp) ([Packagist](https://packagist.org/packages/sabira-khan/eloquent-mcp))
+- [headlamp-pending-explainer](https://github.com/sabira-khan/headlamp-pending-explainer): Headlamp plugin that explains why a Kubernetes pod is stuck in Pending
+
+**Merged contributions**
+
+- **laravel/mcp**: [#425](https://github.com/laravel/mcp/pull/425) (validate the Mcp-Name header of task requests)
 - **laravel/octane**: [#1177](https://github.com/laravel/octane/pull/1177), [#1176](https://github.com/laravel/octane/pull/1176) (FrankenPHP binary handling)
 - **laravel/dusk**: [#1228](https://github.com/laravel/dusk/pull/1228) (arm64 ChromeDriver on Linux)
-- **laravel/docs**: [#11420](https://github.com/laravel/docs/pull/11420)
-- **Kyon147/laravel-shopify**: [#512](https://github.com/Kyon147/laravel-shopify/pull/512), [#511](https://github.com/Kyon147/laravel-shopify/pull/511), [#508](https://github.com/Kyon147/laravel-shopify/pull/508), [#307](https://github.com/Kyon147/laravel-shopify/pull/307), with [#525](https://github.com/Kyon147/laravel-shopify/pull/525) approved
-- **nuxt/image**: [#2368](https://github.com/nuxt/image/pull/2368), [#2369](https://github.com/nuxt/image/pull/2369) in review
+- **laravel/docs**: [#11505](https://github.com/laravel/docs/pull/11505), [#11420](https://github.com/laravel/docs/pull/11420)
+- **canonical/operator**: [#3013](https://github.com/canonical/operator/pull/3013) (docs on replan and start)
+- **Kyon147/laravel-shopify**: [#525](https://github.com/Kyon147/laravel-shopify/pull/525), [#512](https://github.com/Kyon147/laravel-shopify/pull/512), [#511](https://github.com/Kyon147/laravel-shopify/pull/511), [#508](https://github.com/Kyon147/laravel-shopify/pull/508), [#307](https://github.com/Kyon147/laravel-shopify/pull/307)
+
+**In review**: nuxt/image, Shopify/theme-liquid-docs, kubernetes-sigs/headlamp, canonical/vanilla-framework, canonical.com, Kyon147/laravel-shopify
 
 ## Connect with Me
 Gotta a question? Wanna collaborate or share a meme? Reach out to me here:
